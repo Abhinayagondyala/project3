@@ -3,7 +3,7 @@ pipeline {
     stages{
         stage('Build Maven'){
             steps{
-                git url:'https://github.com/Abhinayagondyala/cicd/', branch: "master"
+                git url:'https://github.com/Abhinayagondyala/project3', branch: "master"
                sh 'mvn clean install'
             }
         }
